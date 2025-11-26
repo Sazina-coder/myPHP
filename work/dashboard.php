@@ -6,25 +6,18 @@
     <title>Dashboard</title>
 </head>
 <body>
-
 <?php
-
-if($_SERVER["REQUEST_METHOD"]=="POST"){
-    if(!isset($_COOKIE["emailaddress"])){
-        header("Location:Cookies.php");
-        return;
+    if($_SERVER["REQUEST_METHOD"]=="POST"){
+       setcookie("emailaddress", "", time() - 3600, "/");
+        header("Location: Cookies.php");
+        exit();
     }
-    setcookie("emailaddress",$email,time()- 86400);
-
-
-}
 ?>
-
     <p>Welcome to the dashboard</p>
 
-    <form action="<?php echo htmlspecialchars($_SERVER["PHP_SELF"]) ?>" method="post">
+    <form action="" method="post">
 
-        <button>Logout</button>
+        <button type="submit">Logout</button>
     </form>
     
 </body>
