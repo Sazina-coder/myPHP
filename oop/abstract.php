@@ -10,9 +10,9 @@ abstract class Car {
 
 // Child classes
 class Audi extends Car {
-//   public function intro() : string {
-//     return "Choose German quality! I'm an $this->name!";
-//   }
+  public function intro() : string {
+    return "Choose German quality! I'm an $this->name!";
+  }
 }
 
 class Volvo extends Car {
